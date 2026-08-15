@@ -18,7 +18,7 @@
 
 **Lenguaje principal:** Java (Spring, Spring Boot)
 **Bases de datos:** MySQL, SQL Server
-**Otras tecnologías:** JavaScript (Node.js, Express), Python (Django, Tkinter), HTML5, CSS3, Sass, Bootstrap, Handlebars
+**Otras tecnologías:** JavaScript (Node.js), Python (Django, Tkinter), HTML5, CSS3, Sass, Bootstrap, Handlebars
 
 ---
 
