@@ -13,7 +13,7 @@
 ### 🛠️ Tecnologías y Herramientas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,nodejs,express,python,django,mysql,html,css,sass,bootstrap,git,github,vscode,eclipse" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,js,nodejs,python,django,mysql,html,css,sass,bootstrap,git,github,vscode,eclipse" alt="tech stack" />
 </p>
 
 **Lenguaje principal:** Java (Spring, Spring Boot)
@@ -29,19 +29,6 @@
 - 🌱 Actualmente profundizando en **Java, Spring Boot y APIs REST**.
 - 🤝 Me motiva el trabajo en equipo y el aprendizaje continuo.
 - 📫 Contacto: **maximiliano.diazf27@gmail.com**
-
----
-
-### 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Maximilianodf27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maximilianodf27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Maximilianodf27&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
 
 ---
 
